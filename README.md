@@ -2,7 +2,7 @@
 
 Frontend developer and **BS Cyber Security** student at Iqra University, based in Karachi. I build fast, responsive interfaces with React, Next.js and TypeScript, add AI features where they earn their place, and I’m learning Linux and web application security so what I ship is secure by default.
 
-`Frontend` · `Full-stack` · `AI integrations` · `Cyber security (learning)`
+`Frontend` · `AI integrations` · `Cyber security (learning)`
 
 > [!NOTE]
 > Open to freelance frontend work and collaborations. The quickest way to reach me is by [email](mailto:muhammadesharib1@gmail.com).
